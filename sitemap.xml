@@ -2,6 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://proxyplazza.com/recommendation/</loc>
+    
+    <lastmod>2026-09-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://proxyplazza.com/recommen/vpn_and_proxies_recommendations.html</loc>
+    
+    <lastmod>2026-09-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://proxyplazza.com/recommen/v2ray_node_recommendations.html</loc>
+    
+    <lastmod>2026-09-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://proxyplazza.com/free-nodes/free-v2ray-node-subscriptions.html</loc>
+    
+    <lastmod>2026-09-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://proxyplazza.com/free-nodes/2025-free-v2ray-node-subscriptions.html</loc>
+    
+    <lastmod>2026-09-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://proxyplazza.com/recommen/macos-proxy-clients.html</loc>
     
     <lastmod>2026-08-15</lastmod>
@@ -29,33 +74,6 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/recommen/vpn_and_proxies_recommendations.html</loc>
-    
-    <lastmod>2026-08-09</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://proxyplazza.com/free-nodes/free-v2ray-node-subscriptions.html</loc>
-    
-    <lastmod>2026-08-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://proxyplazza.com/free-nodes/2025-free-v2ray-node-subscriptions.html</loc>
-    
-    <lastmod>2026-08-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://proxyplazza.com/recommen/proxy-recommendations.html</loc>
     
     <lastmod>2026-08-08</lastmod>
@@ -65,7 +83,7 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/hiddify/hiddify_next_mobile_install.html</loc>
+    <loc>https://proxyplazza.com/hiddify/How_to_use_HiddifyCli.html</loc>
     
     <lastmod>2026-08-04</lastmod>
     
@@ -74,7 +92,7 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/hiddify/How_to_use_HiddifyCli.html</loc>
+    <loc>https://proxyplazza.com/hiddify/hiddify_next_mobile_install.html</loc>
     
     <lastmod>2026-08-04</lastmod>
     
@@ -95,24 +113,6 @@
     <loc>https://proxyplazza.com/install/linux.html</loc>
     
     <lastmod>2026-07-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://proxyplazza.com/recommendation/</loc>
-    
-    <lastmod>2026-04-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://proxyplazza.com/recommen/v2ray_node_recommendations.html</loc>
-    
-    <lastmod>2026-04-17</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -263,7 +263,7 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/manual/import.html</loc>
+    <loc>https://proxyplazza.com/manual/intranet-sharing.html</loc>
     
     <lastmod>2025-02-16</lastmod>
     
@@ -281,7 +281,7 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/manual/intranet-sharing.html</loc>
+    <loc>https://proxyplazza.com/manual/import.html</loc>
     
     <lastmod>2025-02-16</lastmod>
     
@@ -308,7 +308,7 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/recommen/make_money_via_instagram.html</loc>
+    <loc>https://proxyplazza.com/recommen/how_to_chose_proxy_nodes.html</loc>
     
     <lastmod>2025-02-16</lastmod>
     
@@ -317,7 +317,7 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/recommen/how_to_chose_proxy_nodes.html</loc>
+    <loc>https://proxyplazza.com/recommen/make_money_via_instagram.html</loc>
     
     <lastmod>2025-02-16</lastmod>
     
@@ -643,7 +643,7 @@
 
   <url>
     <loc>https://proxyplazza.com/</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-09-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
