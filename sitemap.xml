@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://proxyplazza.com/install/macos.html</loc>
+    
+    <lastmod>2026-11-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://proxyplazza.com/hiddify/How_to_use_HiddifyCli.html</loc>
+    
+    <lastmod>2026-11-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://proxyplazza.com/recommendation/</loc>
     
     <lastmod>2026-09-14</lastmod>
@@ -77,15 +95,6 @@
     <loc>https://proxyplazza.com/recommen/proxy-recommendations.html</loc>
     
     <lastmod>2026-08-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://proxyplazza.com/hiddify/How_to_use_HiddifyCli.html</loc>
-    
-    <lastmod>2026-08-04</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -209,15 +218,6 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/install/macos.html</loc>
-    
-    <lastmod>2025-02-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://proxyplazza.com/install/openwrt.html</loc>
     
     <lastmod>2025-02-19</lastmod>
@@ -236,15 +236,6 @@
   </url>
   
   <url>
-    <loc>https://proxyplazza.com/CyberGuard/CyberGuard_instroduction.html</loc>
-    
-    <lastmod>2025-02-16</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://proxyplazza.com/WgetCloud/WgetCloud_introduction.html</loc>
     
     <lastmod>2025-02-16</lastmod>
@@ -254,25 +245,16 @@
   </url>
   
   <url>
+    <loc>https://proxyplazza.com/CyberGuard/CyberGuard_instroduction.html</loc>
+    
+    <lastmod>2025-02-16</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://proxyplazza.com/manual/address-port.html</loc>
-    
-    <lastmod>2025-02-16</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://proxyplazza.com/manual/intranet-sharing.html</loc>
-    
-    <lastmod>2025-02-16</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://proxyplazza.com/manual/</loc>
     
     <lastmod>2025-02-16</lastmod>
     
@@ -291,6 +273,24 @@
   
   <url>
     <loc>https://proxyplazza.com/manual/loadbalance.html</loc>
+    
+    <lastmod>2025-02-16</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://proxyplazza.com/manual/intranet-sharing.html</loc>
+    
+    <lastmod>2025-02-16</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://proxyplazza.com/manual/</loc>
     
     <lastmod>2025-02-16</lastmod>
     
@@ -643,7 +643,7 @@
 
   <url>
     <loc>https://proxyplazza.com/</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
